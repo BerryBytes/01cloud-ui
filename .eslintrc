@@ -1,0 +1,80 @@
+{
+  "parser": "babel-eslint",
+  "parserOptions": {
+    "ecmaFeatures": {
+      "jsx": true
+    }
+  },
+  "extends": [
+    "eslint:recommended",
+    "plugin:react/recommended",
+    "plugin:jsx-a11y/recommended"
+  ],
+  "plugins": [
+    "react",
+    "jsx-a11y"
+  ],
+  "env": {
+    "browser": true,
+    "node": true,
+    "es6": true,
+    "jest": true
+  },
+  "rules": {
+    "no-multiple-empty-lines": [ 2, { "max": 1, "maxEOF": 0, "maxBOF": 0 } ],
+    "eqeqeq": [2],
+    "no-use-before-define": [ 2, { "functions": false } ],
+    "semi": [0, "never"],
+    "react/prefer-es6-class": 0,
+    "react/jsx-filename-extension": 0,
+    "react/jsx-indent": [ 0 ],
+    "react/prop-types": [ 0 ],
+    "class-methods-use-this": [ 0 ],
+    "no-undef": [ 1 ],
+    "no-case-declarations": [ 1 ],
+    "no-return-assign": [ 1 ],
+    "no-param-reassign": [ 0 ],
+    "no-shadow": [ 2 ],
+    "camelcase": [ 0 ],
+    "no-underscore-dangle" : [0, "always"],
+    "no-useless-concat": [2],
+    "no-lone-blocks": [2],
+    "no-useless-constructor": [2],
+    "no-self-compare": [2],
+    "no-mixed-operators": [2],
+    "no-whitespace-before-property": [2],
+    "react/jsx-pascal-case": [2, {"allowAllCaps": true, "ignore" : ["AddonInstallForm_New", "NotificationIcon_New"]} ],
+    "react/jsx-closing-tag-location": "error",
+    "react/jsx-closing-bracket-location": [2, "tag-aligned"],
+    "react/jsx-indent-props": [0, 2],
+    "jsx-a11y/label-has-associated-control": [ 0 ],
+    "jsx-a11y/no-autofocus": [ 0 ],
+    "jsx-a11y/click-events-have-key-events": [ 0 ],
+    "jsx-a11y/no-static-element-interactions": [ 0 ],
+    "jsx-a11y/no-noninteractive-element-interactions": [ 0 ]
+  },
+  "settings": {
+    "react": {
+      "createClass": "createReactClass", // Regex for Component Factory to use,
+                                         // default to "createReactClass"
+      "pragma": "React",  // Pragma to use, default to "React"
+      "fragment": "Fragment",  // Fragment to use (may be a property of <pragma>), default to "Fragment"
+      "version": "detect", // React version. "detect" automatically picks the version you have installed.
+                           // You can also use `16.0`, `16.3`, etc, if you want to override the detected value.
+                           // default to latest and warns if missing
+                           // It will default to "detect" in the future
+      "flowVersion": "0.53" // Flow version
+    },
+    "propWrapperFunctions": [
+        // The names of any function used to wrap propTypes, e.g. `forbidExtraProps`. If this isn't set, any propTypes wrapped in a function will be skipped.
+        "forbidExtraProps",
+        {"property": "freeze", "object": "Object"},
+        {"property": "myFavoriteWrapper"}
+    ],
+    "linkComponents": [
+      // Components used as alternatives to <a> for linking, eg. <Link to={ url } />
+      "Hyperlink",
+      {"name": "Link", "linkAttribute": "to"}
+    ]
+  }
+}

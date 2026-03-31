@@ -1,0 +1,10 @@
+.imgGrid{
+    text-align: center;
+
+}
+
+.defaultImg{
+	width:400px;
+	object-fit: cover;
+
+}

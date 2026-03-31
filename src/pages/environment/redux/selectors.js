@@ -1,0 +1,1 @@
+export const currentEnvironmentSelector = (state) => state.EnvironmentReducer.currentEnvironment
