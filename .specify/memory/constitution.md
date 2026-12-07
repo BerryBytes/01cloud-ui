@@ -83,8 +83,8 @@ Rationale: fewer, maintained dependencies mean fewer vulnerabilities and easier 
 
 ## Development Workflow
 
-- Work is done on short-lived branches with Conventional Commit messages (enforced by
-  commitlint) and merged through pull requests.
+- Work is done on short-lived branches with Conventional Commit messages that follow
+  `commitlint.config.cjs`, and is merged through pull requests.
 - Non-trivial features follow Spec Kit: `/speckit-specify` → (`/speckit-clarify`) →
   `/speckit-plan` → `/speckit-tasks` → (`/speckit-analyze`) → `/speckit-implement`. Each plan
   includes a Constitution Check against these principles.
