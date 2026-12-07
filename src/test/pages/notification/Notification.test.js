@@ -36,16 +36,11 @@ describe("Notification Unit Test", () => {
       const wrapper = findByTestAttr(component, "notificationContainer");
       expect(wrapper.length).toBe(1);
     });
-    
-
 
     it("should render skeleton", () => {
         const wrapper = findByTestAttr(component, "notySkeleton");
         expect(wrapper.length).toBe(5);
     });
-
-
-
 
     describe("Render notifications list", () => {
         beforeEach(() => {
@@ -115,9 +110,6 @@ describe("Notification Unit Test", () => {
           const backdropLoader = findByTestAttr(component, "backdrop-loader")
           expect(backdropLoader.length).toBe(1)
         })
-        
-
-
 
     })
 });

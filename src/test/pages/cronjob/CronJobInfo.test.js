@@ -156,12 +156,10 @@ describe("CronJob Info Unit Test", () => {
       expect(wrapper.length).toBe(1);
     });
 
-
     it("should render cronjob expression", () => {
       const wrapper = findByTestAttr(component, "cronJobExpression");
       expect(wrapper.length).toBe(0);
     });
-
 
     it("should render cronJobHistory ", () => {
       const wrapper = findByTestAttr(component, "cronJobHistory");
@@ -173,7 +171,6 @@ describe("CronJob Info Unit Test", () => {
       const refresh = findByTestAttr(wrapper, "refreshButton");
       expect(refresh.length).toBeGreaterThanOrEqual(0);
     });
-
 
     it("should render CronJobSkeleton with null cronjob_log as prop ", () => {
       const wrapper = component.find(CronJobSkeleton);
@@ -206,32 +203,20 @@ describe("CronJob Info Unit Test", () => {
         expect(wrapper.length).toBe(0);
       });
 
-
-
-
-
-
-
       it("should render  Edit option", () => {
         const edit = findByTestAttr(component, "edit-item");
         expect(edit.length).toBe(0);
       });
-
 
       it("should render  Run Now option", () => {
         const run = findByTestAttr(component, "run-item");
         expect(run.length).toBe(0);
       });
 
-
       it("should render Delete option", () => {
         const deletea = findByTestAttr(component, "delete-item");
         expect(deletea.length).toBe(0);
       });
-
-
-
-
 
     });
 
@@ -255,12 +240,10 @@ describe("CronJob Info Unit Test", () => {
         expect(edit.length).toBe(0);
       });
 
-
       it("should render  Run Now option", () => {
         const run = findByTestAttr(component, "run-item");
         expect(run.length).toBe(0);
       });
-
 
       it("shouldn't render Delete option", () => {
         const edit = findByTestAttr(component, "delete-item");

@@ -103,7 +103,6 @@ describe("ContainerMonitoring test", () => {
     expect(ramChartCardComp.first().props().environmentInsights).toBe(
       containerInsightGraphData
     );
-    
 
   });
 

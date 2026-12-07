@@ -100,7 +100,6 @@ export class ClusterWS extends Component {
               },
             };
 
-
             this.props.updateClusterPackageStatus(newStatus);
           } else if (_data.type === "operator-status") {
             let newStatus = {

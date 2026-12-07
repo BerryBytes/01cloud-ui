@@ -57,7 +57,6 @@ describe("ClusterStorage component", () => {
       expect(avatar).toBeTruthy();
     });
 
-
   });
 
   describe("Card Title", () => {
@@ -117,17 +116,9 @@ describe("ClusterStorage component", () => {
       expect(header.props().action).toBeFalsy;
     });
 
-
   });
 
   describe("Card Content", () => {
-
-
-
-
-
-
-
 
   });
 

@@ -102,7 +102,6 @@ describe("SnapshotsTab Component", () => {
 		expect(wrapper.length).toBe(1)
 	})
 
-
 	it("preserve-confirm popup disagree", () => {
 		const wrapper = findByTestAttr(component, "preserve-confirm")
 		wrapper.props().handleDisAgree()
@@ -124,7 +123,6 @@ describe("SnapshotsTab Component", () => {
 		const wrapper = findByTestAttr(component, "delete-popup")
 		expect(wrapper.length).toBe(1)
 	})
-
 
 	it("delete-confirm popup disagree", () => {
 		const wrapper = findByTestAttr(component, "delete-popup")
@@ -172,7 +170,6 @@ describe("SnapshotsTab Component", () => {
 		let wrapper = findByTestAttr(component, "no-snapshots");
 		expect(wrapper.length).toBe(1);
 	});
-
 
 	it("Should render snapshot status", () => {
 		component.setProps({

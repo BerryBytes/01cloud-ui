@@ -70,7 +70,6 @@ describe('Cluster Package Component', () => {
         expect(collapseComponent.props().in).toBe(false);
     })
 
-
     it('should render content inside the collapse without errors', () => {
         const wrapper = findByTestAttr(component, "card-content-inside-collapse");
         expect(wrapper.length).toBe(1)

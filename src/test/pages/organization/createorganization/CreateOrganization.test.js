@@ -126,7 +126,6 @@ describe("Create Organization component unit test", () => {
     expect(wrapper.length).toBe(0);
   });
 
-
   it("should show skeletons for subscriptions card if organization plan list isn't fetched", () => {
     component.setProps({ orgPlansList: undefined });
     const wrapper = findByTestAttr(component, "skeleton-card");
@@ -296,10 +295,6 @@ describe("Create Organization component unit test", () => {
     expect(subscriptionList.props().selectedSubscriptionId).toBe(999);
     expect(component.state().selectedSubscriptionId).toBe(999);
   });
-
-
-
-
 
   it("on image cropper on success, imgUploadeditModeEnabled should be false", () => {
     component.setState({ imgUploadeditModeEnabled: true });

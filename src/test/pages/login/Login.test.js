@@ -32,21 +32,10 @@ describe('Login', () => {
     beforeEach(() => {
         wrapper = setup({})
     })
-
     
     it('css base line render', () => {
         expect(wrapper.find(CssBaseline)).toHaveLength(0);
     })
-
-
-
-
-
-
-
-
-
-
 
     it("should call isAlreadyLoggedIn currentOrganization is greater then 0", () =>{
         wrapper= setup({hasValidSession:true, history:{push:jest.fn()}, currentOrganization:{id:1}})

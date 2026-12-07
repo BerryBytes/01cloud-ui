@@ -47,7 +47,6 @@ export class Initalize extends Component {
         }
     }
 
-
     render() {
 
         const { classes,t } = this.props;
@@ -78,10 +77,6 @@ export class Initalize extends Component {
         )
     }
 }
-
-
-
-
 
 export default connect(
     null,

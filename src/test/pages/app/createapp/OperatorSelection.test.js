@@ -86,7 +86,6 @@ const setup = props => {
 
         })
 
-
     })
     describe("cluster selected", () =>{
         beforeEach(() =>{

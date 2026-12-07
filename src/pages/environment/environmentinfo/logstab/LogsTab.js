@@ -130,14 +130,8 @@ export class LogsTab extends Component {
                     }
                 }
             }
-            if(nextProps.environmentStatus){
-                if(this.props.environmentStatus.length === 0 && nextProps.environmentStatus.length > 0)
-                {
-                }
-            }
         }
     }
-
 
     componentWillUnmount(){
         this.props.clearEnvLogsStatus()

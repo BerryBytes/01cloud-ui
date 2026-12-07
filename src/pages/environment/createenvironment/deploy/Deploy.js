@@ -37,7 +37,6 @@ class Deploy extends Component {
         }
     }
 
-
     handleDeploy = () => {  
         const { completeData } = this.props;
         const payload = {

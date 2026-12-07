@@ -143,7 +143,6 @@ export function Support(props) {
     }
   }, [props.userTickets]);
 
-
   const handleTicketClick = (ticket) => {
     props.history.push({
       pathname: paths.TICKET_DETAIL.replace(":id", ticket.id),
@@ -151,16 +150,11 @@ export function Support(props) {
     });
   };
 
-
   const createTicket = () => {
     props.history.push({
       pathname: paths.TICKET_CREATE,
     });
   };
-
-
-
-
 
   const getStatus = (status) => {
     switch (status) {

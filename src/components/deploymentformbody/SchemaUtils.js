@@ -3,7 +3,6 @@ import * as jsonpatch from "fast-json-patch";
 import { isEmpty, set } from "lodash";
 import YAML from "yaml";
 
-
 const { nullOptions } = require("yaml/types");
 nullOptions.nullStr = "";
 

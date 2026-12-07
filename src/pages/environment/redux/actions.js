@@ -607,7 +607,6 @@ export const updateFileManagerStatus = (id, status) => ({
 	data: {id,status}
 }); 
 
-
 export const updateGitBranch = (eId, jsonBody, service_type, callback) => ({
 	type: UPDATE_GIT_BRANCH,
 	data: { eId, jsonBody, service_type, callback },

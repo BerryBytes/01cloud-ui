@@ -60,7 +60,6 @@ const setUp = (props = {}, state) => {
         expect(pluginConfigMain.length).toBe(1);
     })
 
-
     it("plugin confirmation on blocked", () => {
         const pluginConfigBlock = findByTestAttr(component, "pluginConfig-main").first();
         act(() => {
@@ -192,9 +191,3 @@ const setUpPropertyItem = (props = {}, state) => {
         component = setUpPropertyItem({data: {fieldType:"list", itemsUrl:""}});
     })
   })
-
-
-  
-
-
-

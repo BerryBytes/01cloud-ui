@@ -201,14 +201,6 @@ describe("Operator Form test", () => {
     expect(updateChannelField.props().value).toBe(operator.channels[0].name);
   });
 
-
-
-
-
-
-
-
-
   it("it should render approval strategy mode field", () => {
     const approvalStrategyField = findByTestAttr(
       component,

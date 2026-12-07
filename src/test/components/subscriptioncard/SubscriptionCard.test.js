@@ -65,7 +65,6 @@ describe("Subscription Card Component", () => {
         expect(wrapper.length).toBe(0);
     })
 
-
     it('should render memory details component', () => {
         const wrapper = findByTestAttr(component, "memory-details");
         expect(wrapper.length).toBe(1);

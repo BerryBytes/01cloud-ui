@@ -30,5 +30,4 @@ describe("CustomButton Component", () => {
     expect(wrapper.text()).toBe("Submit");
   });
 
-
 });

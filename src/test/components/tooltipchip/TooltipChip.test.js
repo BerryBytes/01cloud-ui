@@ -48,5 +48,4 @@ describe("Subscription Card Component", () => {
         expect(wrapper.length).toBe(1)
     })
 
-
 })

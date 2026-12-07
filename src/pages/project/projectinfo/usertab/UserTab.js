@@ -18,8 +18,6 @@ import ExitToAppIcon from '@material-ui/icons/ExitToApp';
 import GroupIcon from '@material-ui/icons/Group';
 import palette from '../../../../theme/palette';
 
-  
-
 const styles = () => ({
   emailText: {
     color: `${palette.text.disabled} !important` 

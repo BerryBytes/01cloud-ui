@@ -766,6 +766,7 @@ function* getProviderPermissions(payload) {
       yield put({ type: GET_PROVIDER_PERMISSIONS_SUCCESS, data });
     } 
   } catch (error) {
+    // The request failed; this saga ignores the error on purpose.
   }
 }
 

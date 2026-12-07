@@ -47,7 +47,6 @@ describe('Reset Password Test', () => {
         expect(wrapper.length).toBe(0)
     })
 
-
     it('should render formik component', () => {
         const wrapper = findByTestAttr(component,"formik-component");
         expect(wrapper.length).toBe(1)

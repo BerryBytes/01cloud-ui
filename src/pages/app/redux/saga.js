@@ -144,6 +144,7 @@ function* fetchEnvironmentsByAppId(payload) {
       yield put({ type: FETCH_APP_ENVIRONMENTLIST_SUCCESS, data });
     } 
   } catch (error) {
+    // The request failed; this saga ignores the error on purpose.
   }
 }
 
@@ -263,6 +264,7 @@ function* fetchAppAvailableResource(payload) {
       yield put({ type: FETCH_APP_AVAILABLE_RESOURCE_SUCCESS, data });
     }
   } catch (error) {
+    // The request failed; this saga ignores the error on purpose.
   }
 }
 
@@ -450,6 +452,7 @@ function* fetchGITBranches(payload) {
       yield put({ type: FETCH_GIT_BRANCHES_SUCCESS, data });
     }
   } catch (error) {
+    // The request failed; this saga ignores the error on purpose.
   }
 }
 

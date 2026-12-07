@@ -199,8 +199,6 @@ function* fetchEnvDetails(payload) {
   }
 }
 
-
-
 function deleteEnvCall(sessionToken, payload) {
   const config = {
     headers: {
@@ -1042,7 +1040,6 @@ function* installAddon(payload){
      toast.success(message);
      yield call(fetchInstalledAddons,{ data: {id: payload.data.eId}});
      yield call(startFetchStateCall, sessionToken, {data: {id: payload.data.eId}});
-
      
     } else {
       yield put({
@@ -1087,7 +1084,6 @@ function* modifyAddon(payload){
      yield put({ type: FETCH_ADDON_INFO, data: payload.data })
      yield call(startFetchStateCall, sessionToken, {data: {id: payload.data.eId}});
      toast.success(message);
-
      
     } else {
       yield put({
@@ -1107,7 +1103,6 @@ function* modifyAddon(payload){
       
   }
 }
-
 
 function reCreateEnvironmentCall(sessionToken, payload) {
   const config = {
@@ -1280,8 +1275,6 @@ function* fetchEnvWorkflows(payload) {
     yield put({ type: FETCH_ENV_WORKFLOW_FAILURE });
     if(err?.response?.data?.error){
       toast.error(err.response.data.error);
-    }
-    else{
     }
   }
 }
@@ -1531,7 +1524,6 @@ function* fetchScheduleLog(payload) {
       toast.error(error.response.data.error);
   }
 }
-
 
 function* updateFileManagerStatus(payload) {
   try {

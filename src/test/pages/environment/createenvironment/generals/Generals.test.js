@@ -162,13 +162,6 @@ describe("Create Environment: Generals", () => {
         expect(wrapper.length).toBe(1);
       });
 
-
-
-
-
-        
-
-
       it("should render the environment variables table without fail", () => {
         const wrapper = findByTestAttr(component, "env-var-table");
         expect(wrapper.length).toBe(1);
@@ -185,15 +178,6 @@ describe("Create Environment: Generals", () => {
         const wrapper = findByTestAttr(component, "env-var-value").at(0);
         expect(wrapper.props().value).toBe("my-value");
       });
-
-
-
-
-
-
-
-
-
 
     });
 

@@ -50,20 +50,17 @@ export function DeploymentForm(props) {
         }
     }, [props.chartConfig]);
 
-
     useEffect(() => {
         if (!selectedVersion || selectedVersion !== "Version") {
             props.getChartVersionConfig(selectedVersion);
         }
     }, [selectedVersion]);
 
-
     useEffect(() => {
         if (!valuesModified) {
             setAppValues(selected.values || "");
         }
     }, [selected.values, valuesModified]);
-
 
     const handleValuesChange = (value) => {
         setAppValues(value);
@@ -105,9 +102,6 @@ export function DeploymentForm(props) {
         }
         return false;
     };
-
-
-
 
     return (
         <section data-test="main-container">

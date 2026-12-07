@@ -370,9 +370,6 @@ describe("OrganizationInfo", () => {
     });
   });
 
-
-
-
   describe("with mount", () => {
     beforeEach(() => {
       const div = document.createElement("div");
@@ -389,7 +386,6 @@ describe("OrganizationInfo", () => {
         document.body.removeChild(div);
       }
     });
-
 
     it("on mount if path is available in location's state, push should be called", () => {
       component = setupMount({ location: { state: { path: "test" } } });

@@ -50,14 +50,6 @@ describe("Scripts component", () => {
     expect(wrapper.length).toBe(1);
   });
 
-
-
-
-
-
-
-
-
   describe("Props source 1 and readOnly false", () => {
     beforeEach(() => {
       component = setUp({

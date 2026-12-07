@@ -308,7 +308,6 @@ import FileUpload from "../fileupload/Fileupload";
         }
     }
 
-
     UNSAFE_componentWillReceiveProps(nextProps) {
         if((!this.props.pluginVersionConfig.type && nextProps.pluginVersionConfig && nextProps.pluginVersionConfig.type) || (JSON.stringify(this.props.pluginVersionConfig
             ) !== JSON.stringify(nextProps.pluginVersionConfig)))

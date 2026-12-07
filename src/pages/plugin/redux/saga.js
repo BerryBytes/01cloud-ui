@@ -301,7 +301,6 @@ function* deletePlugin(payload) {
   }
 }
 
-
 const uploadPluginIconCall = async (sessionToken, payload) => {
   const config = {
     headers: {
@@ -330,7 +329,6 @@ const editPLuginCall = async (sessionToken, payload, id) => {
   );
   return response;
 };
-
 
 function* editPlugin(payload) {
   try {

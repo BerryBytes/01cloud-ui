@@ -94,13 +94,7 @@ describe("CDChangePopup test", () => {
     expect(submitButton.length).toBeGreaterThanOrEqual(0);
   });
 
-
-
-
-
   describe("when confirm popup is opened", () => {
-
-
 
     it("on confirm disagree, confirm popup should be closed", () => {
       let confirmActionPopupComp = component.find(ConfirmActionPopup);
@@ -149,7 +143,6 @@ describe("CDChangePopup test", () => {
       );
     });
 
-
     it("should render correct popup message", () => {
       const popupMessage = findByTestAttr(component, "popup-msg").first();
       expect(popupMessage.text()).toBe("Environment.SettingsTab.changeBranchConfirm");
@@ -173,7 +166,6 @@ describe("CDChangePopup test", () => {
         crEnvironmentDetails.application.image_repo
       );
     });
-
 
     it("should render correct popup message", () => {
       const popupMessage = findByTestAttr(component, "popup-msg").first();

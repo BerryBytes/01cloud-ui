@@ -369,8 +369,6 @@ describe("CDsettingsTab Tab Component", () => {
         expect(component.state().deploymentErrors).toBe("err");
     });
 
-
-
     it("should render cd error message if cdSettingError ", () => {
         component.setProps({
             cdSettingsError: 401
@@ -408,7 +406,6 @@ describe("CDsettingsTab Tab Component", () => {
         const wrapper = findByTestAttr(component, "save-button")
         expect(wrapper.length).toBe(0);
     });
-
 
     it("should render Popover component", () => {
         const wrapper = component.find(Popover)

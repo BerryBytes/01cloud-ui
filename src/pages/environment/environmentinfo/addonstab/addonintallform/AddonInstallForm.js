@@ -329,7 +329,6 @@ function AddonInstallForm(props) {
         return v.name === selectedVersion;
       });
 
-
     const payload = {
       variables: _newGeneralsFormData,
       version,

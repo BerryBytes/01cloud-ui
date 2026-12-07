@@ -101,7 +101,6 @@ describe("PodInfo test", () => {
     expect(containerOverViewCard.props().restartCount).toBe(restartCount);
   });
 
-
   it("should render ActivityLogs with correct props", () => {
     const activityLogs = component.find(ActivityLogs);
 
@@ -589,4 +588,3 @@ describe("PodInfo test", () => {
     expect(clearPodEvents).toHaveBeenCalled();
   });
 });
-

@@ -64,7 +64,6 @@ describe('Cluster DNS test', () => {
         expect(wrapper.props().in).toBeFalsy()
     })
 
-
     it('should not render tooltip component', () => {
         const wrapper = findByTestAttr(component,"tool-tip-component");
         expect(wrapper.length).toBe(0)

@@ -6,7 +6,6 @@ import { findByTestAttr } from "../../../helpers/utils";
 
 configure({ adapter: new Adapter() });
 
-
 const setup = props => {
   const initialProps = {
     classes: {},
@@ -17,8 +16,6 @@ const setup = props => {
   let component = shallow(<CustomizedDialogs {...initialProps} t={() => ""} />);
   return component;
 };
-
-
 
 describe("Cron Job Popup Test", () => {
   let component;
@@ -31,25 +28,5 @@ describe("Cron Job Popup Test", () => {
     const wrapper = findByTestAttr(component, "main-container");
     expect(wrapper.length).toBe(1);
   });
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 });

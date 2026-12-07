@@ -75,7 +75,6 @@ describe("PaymentDue Component", () => {
     expect(wrapper.length).toBe(1);
   });
 
-
   it("should render $0 label if total due not available", () => {
     component = setup({ userInvoice: null });
     const wrapper = findByTestAttr(component, "total-due");

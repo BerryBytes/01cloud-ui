@@ -68,8 +68,6 @@ const useStyles = () => ({
 
 });
 
-     
-
 export class NodeGroup extends Component {
     constructor(props) {
         super(props);
@@ -116,10 +114,7 @@ export class NodeGroup extends Component {
 
         const { node_group_labels } = _ngData;
 
-
         node_group_labels[ind].key = value;
-        
-
     
         node_group_detail[index] = _ngData;
 
@@ -180,7 +175,6 @@ export class NodeGroup extends Component {
         const { node_group_labels } = _ngData;
 
         node_group_labels[ind].value = value;
-
     
         node_group_detail[index] = _ngData;
 

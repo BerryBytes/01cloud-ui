@@ -318,6 +318,7 @@ function* getSidebarProjectDetails(payload){
     yield put({ type: GET_SIDEBAR_PROJECT_DETAILS_SUCCESS, data })
     
   } catch (error) {
+    // The request failed; this saga ignores the error on purpose.
   }
 }
 

@@ -12,10 +12,8 @@ import MuiTextField from "../../components/textfield/MuiTextField";
 import { updateClusterRepo } from './redux/actions';
 import { useTranslation } from 'react-i18next';
 
-
 export const ClusterImportEndpoints = (props) => {
     const [t] = useTranslation()
-
 
     const [formData, setFormData] = useState({
         image_repo_username: "",

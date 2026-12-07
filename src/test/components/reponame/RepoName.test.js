@@ -59,7 +59,6 @@ describe("RepoName component", () => {
       });
     });
 
-
     it("Shouldn't render project card container", () => {
       const wrapper = findByTestAttr(component, "projectCardContainer");
       expect(wrapper.length).toBe(0);

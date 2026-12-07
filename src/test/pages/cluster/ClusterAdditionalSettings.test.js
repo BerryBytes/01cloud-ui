@@ -48,11 +48,6 @@ describe("ClusterAdditionalSettings test", () => {
     expect(additionalSettingsContainer).toHaveLength(1);
   });
 
-
-
-
-
-
   describe("when expanded", () => {
     beforeEach(() => {
       const headerAvatar = shallow(
@@ -63,26 +58,6 @@ describe("ClusterAdditionalSettings test", () => {
 
       expandButton.props().onClick();
     });
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
   });
 

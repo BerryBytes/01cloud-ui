@@ -92,13 +92,11 @@ export class Registration extends Component {
       setTimeout( function () { $this.firstNameInput.current.focus(); }, 500)
     }
 
-
     handleAgreeTerms = (e) => {
         this.setState({
             agreeTerms : e.target.checked
         })
     }
-
 
     onChangeRecaptcha = (token) => {
       this.setState(
@@ -107,7 +105,6 @@ export class Registration extends Component {
         }
       );
     };
-
   
     render () {
         const { t,classes } = this.props;

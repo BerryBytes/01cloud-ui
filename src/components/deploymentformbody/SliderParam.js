@@ -2,8 +2,6 @@ import React, { useEffect, useState } from "react";
 import Slider from "./Slider";
 import { TextField, InputAdornment } from "@material-ui/core";
 
-
-
 function toNumber(value) {
   return typeof value === "number" ? value : Number(value.replace(/[^\d.]/g, ""));
 }

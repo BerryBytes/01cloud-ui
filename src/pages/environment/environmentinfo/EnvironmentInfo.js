@@ -88,8 +88,6 @@ function a11yProps(index) {
     };
 }
 
-
-
 export class EnvironmentInfo extends Component {
 
   constructor(props){
@@ -204,8 +202,6 @@ export class EnvironmentInfo extends Component {
     componentDidMount(){
       this.props.fetchRolesAction();
       this.initialize(this.props.match.params.eId.split('#')[0]);
-      if(this.props.environmentDetails && this.props.environmentDetails.application){
-      }
       if(this.props.environmentDetails?.version && this.props.environmentDetails?.other_version){
         this.manageVersions(this.props.environmentDetails.version, this.props.environmentDetails.other_version)       
       }
@@ -343,7 +339,6 @@ export class EnvironmentInfo extends Component {
         }
 
       }
-        
 
       if(newProps.environmentDetails?.version && newProps.environmentDetails?.other_version){
         this.manageVersions(newProps.environmentDetails.version, newProps.environmentDetails.other_version)
@@ -405,10 +400,6 @@ export class EnvironmentInfo extends Component {
       this.props.clearPlugInVersions();
       this.props.clearPluginDetails();
     }
-
-
-
-
 
     manageVersions = (main, other) => {    
       const mainVersion =  typeof main !== "object" ? JSON.parse(main) : main
@@ -586,10 +577,6 @@ return !!tabIndexes[tabIndexesProp] && tabIndexes[tabIndexesProp] > -1
       console.log(ErrorInfo);
       
       const _versionObj = environmentDetails.version ?? "";
-
-
-    
-
     
       let tabIndexes = this.getTabIndexes();
 

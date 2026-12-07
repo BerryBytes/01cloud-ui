@@ -60,7 +60,6 @@ describe("OAuth Component", () => {
         expect(wrapper.length).toBe(0)
     })
 
-
     it("should render avatar-container", () => {
         const wrapper = findByTestAttr(component, "avatar-container")
         expect(wrapper.length).toBe(0)

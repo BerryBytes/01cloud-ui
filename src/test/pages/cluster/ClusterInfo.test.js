@@ -66,7 +66,6 @@ describe("ClusterInfo component", () => {
 			expect(wrapper.props().rowValue).toBe("gcp");
 		});
 
-
 		it("should display correct cluster creation date", () => {
 			component.setProps({
 				clusterDetails: {
@@ -87,17 +86,11 @@ describe("ClusterInfo component", () => {
 			expect(wrapper.length).toBe(1);
 		});
 
-
-
-
-
-
 		it("should display correct Zone", () => {
 			component.setProps({ clusterDetails: { ...cd, zone: ["zone1"] } });
 			const wrapper = findByTestAttr(component, "project-zone");
 			expect(wrapper.props().rowValue).toBe("zone1");
 		});
-
 
 	});
 
@@ -124,8 +117,6 @@ describe("ClusterInfo component", () => {
 			const wrapper = findByTestAttr(component, "imported-zone");
 			expect(wrapper.props().rowValue).toBe("zone1");
 		});
-
-
 
 	});
 

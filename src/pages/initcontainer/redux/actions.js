@@ -58,7 +58,6 @@ const clearInitContainerDetails = () => ({
 
 const clearInitContainerList = () => ({ type: CLEAR_INIT_CONTAINER_LIST });
 
-
 export {
   fetchInitContainerList,
   fetchInitContainerDetails,

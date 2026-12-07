@@ -68,7 +68,6 @@ describe("AccessToken unit testing",() => {
         expect(main.length).toBe(1);
     })
 
-
     it("loader for loading token lists", () => {
         component = setUp({ProfileTabReducer:{loadingTokenList:true}});
         const loader = findByTestAttr(component, "fetch-loader").first();
@@ -86,7 +85,6 @@ describe("AccessToken unit testing",() => {
         const loader = findByTestAttr(component, "create-loader").first();
         expect(loader.length).toBe(1);
     })
-
 
     describe("when token list and new token have value", () => {
         beforeEach(() => {

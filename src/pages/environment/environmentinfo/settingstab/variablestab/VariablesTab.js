@@ -176,7 +176,6 @@ export class VariablesTab extends Component {
     });
   }
 
-
   handleSaveVariables = (variable) => {
     this.setState({
       vars: variable,

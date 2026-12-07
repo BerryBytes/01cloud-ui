@@ -78,7 +78,6 @@ describe("New cluster scan", () => {
         wrapper.simulate("change")
     });
 
-
     it("should render backdroploader", () => {
         const wrapper = component.find(BackdropLoader);
         expect(wrapper.length).toBe(0);

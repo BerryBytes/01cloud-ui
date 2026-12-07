@@ -1601,7 +1601,6 @@ const setupMount = (props) => {
     );
 }
 
-
 describe("Testing Of Create Ticket Form", () => {
     let component;
     
@@ -1650,12 +1649,10 @@ describe("Testing Of Create Ticket Form", () => {
         expect(wrapper.length).toBe(0)
     })
 
-
     it('should render priority label', () => {
         const wrapper = findByTestAttr(component,"priority-label")
         expect(wrapper.length).toBe(0)
     })
-
 
     it('should not render issue type label when no issue type props are available', () => {
         const wrapper = findByTestAttr(component,"issueTypes-label")
@@ -1666,8 +1663,6 @@ describe("Testing Of Create Ticket Form", () => {
         const valueComponent = findByTestAttr(component, "supportTypeValue-component")
         expect(valueComponent.length).toBe(0)
     })
-
-        
 
     it('should render markdown field', () => {
         const wrapper = findByTestAttr(component,"markdown-field")
@@ -1794,11 +1789,6 @@ describe("Testing Of Create Ticket Form", () => {
         const wrapper = findByTestAttr(component,"select-environment")
         expect(wrapper.length).toBe(0)
     })
-
-
-
-     
-        
 
     describe('with mount', () => {
         beforeEach(() => {

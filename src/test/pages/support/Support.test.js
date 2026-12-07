@@ -235,8 +235,6 @@ describe("Tickets List Page", () => {
     expect(deletingTicketLoader).toHaveLength(1);
   })
 
-
-
   describe("Test for Ticket List Page", () => {
     let outWrapper;
     beforeEach(() => {
@@ -246,7 +244,6 @@ describe("Tickets List Page", () => {
       component = setUp(props, {});
       outWrapper = findByTestAttr(component, "ticket-list-container");
     });
-
 
     it("should render Create Ticket Button", () => {
       const createButton = findByTestAttr(outWrapper, "create-ticket-button");

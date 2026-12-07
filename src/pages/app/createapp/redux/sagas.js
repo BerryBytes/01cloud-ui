@@ -52,7 +52,6 @@ function fetchRegionsApicall(sessionToken) {
  return axios.get(endpoints.REGIONS , config)
 }
 
-
 function fetchPluginPluginsVersionsApicall(sessionToken, payload) {
   const config = {
    headers : {

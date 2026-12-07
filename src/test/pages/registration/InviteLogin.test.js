@@ -215,7 +215,6 @@ describe("Invite Login Component", () => {
             const field = findByTestAttr(wrapper.dive(), "confirm-password-field")
             expect(field.length).toBe(1)
         })
-             
 
         it("should render agree checkbox inside formik",() => {
             const wrapper = component.find(Formik)

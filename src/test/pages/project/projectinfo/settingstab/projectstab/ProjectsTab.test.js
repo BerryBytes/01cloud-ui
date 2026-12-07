@@ -84,16 +84,6 @@ describe("ProjectsTab Component", () => {
       expect(wrapper.length).toBe(1);
     });
 
-
-
-
-
-
-
-
-
-
-
   });
 
   describe("Project Edit Panel", () => {
@@ -241,12 +231,9 @@ describe("ProjectsTab Component", () => {
     );
   });
 
-
   it("should not render the image cropper component by default", () => {
     const wrapper = findByTestAttr(component, "image-cropper");
     expect(wrapper.length).toBe(0);
   });
-
-
 
 });

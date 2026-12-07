@@ -78,7 +78,6 @@ export class CreateClusterMaster extends Component {
         })
     }
 
-
     UNSAFE_componentWillReceiveProps(nextProps) {
         if(nextProps) {
           if(this.state.isEditMode && !this.props.clusterDetails && nextProps.clusterDetails){

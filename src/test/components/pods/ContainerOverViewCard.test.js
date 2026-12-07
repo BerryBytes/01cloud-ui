@@ -34,7 +34,6 @@ const setup = (props) => {
 describe("ContainerOverViewCard test", () => {
   let component;
 
-
   it("should render container overview card", () => {
     component = setup();
     const containerOverviewCard = findByTestAttr(
@@ -159,7 +158,6 @@ describe("ContainerOverViewCard test", () => {
       expect(containerMemoryLimit.props().rowValue).toBe(
         container.resources.limits.memory
       );
-
 
     });
   });

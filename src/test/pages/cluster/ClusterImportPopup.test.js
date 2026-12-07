@@ -229,8 +229,6 @@ describe("Cluster Import Popup Component", () => {
       expect(field.length).toBe(1);
     });
 
-
-
     it("changing the provider other than select must render MultiValueChipInput ", () => {
       const wrapper = findByTestAttr(component, "provider-select");
       wrapper.simulate("change", {

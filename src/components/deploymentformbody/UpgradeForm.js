@@ -116,20 +116,17 @@ export function UpgradeForm(props) {
         }
     }, [selected.values, modifications, valuesModified]);
 
-
     useEffect(() => {
         if (selectedVersion && selectedVersion !== "Version") {
             props.getChartVersionConfig(selectedVersion);
         }
     }, [selectedVersion]);
 
-
     useEffect(() => {
         if (!valuesModified) {
             setAppValues(selected.values || "");
         }
     }, [selected.values, valuesModified]);
-
 
     const handleValuesChange = (value) => {
         setAppValues(value);

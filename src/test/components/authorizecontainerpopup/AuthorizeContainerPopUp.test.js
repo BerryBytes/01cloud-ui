@@ -160,7 +160,6 @@ describe('Authorize Container Popup', () => {
         expect(wrapper.props().disabled).toBeFalsy()
     })
 
-
     it("should render Alert when errorMeassage in props", () => {
         component.setProps({
             errorMessage: "message"
