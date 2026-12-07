@@ -16,6 +16,7 @@ A React-based frontend for the 01Cloud platform. This application provides the u
 - [Available Scripts](#available-scripts)
 - [Docker and Make Targets](#docker-and-make-targets)
 - [Testing and Code Quality](#testing-and-code-quality)
+- [Spec-Driven Development (Spec Kit)](#spec-driven-development-spec-kit)
 - [Project Structure](#project-structure)
 - [Contributing](#contributing)
 - [Security](#security)
@@ -57,8 +58,11 @@ The repository also includes unit tests, linting, Docker targets, issue template
 - React Router v5
 - Redux and Redux Saga
 - Material-UI v4
-- Jest, Enzyme, and React Testing Library
-- react-scripts
+- Jest 30, Enzyme, and React Testing Library
+- Vite 8 (dev server and production build)
+- ESLint 9 (flat config)
+- Node.js 26 LTS
+- GitHub Spec Kit for spec-driven development
 
 ---
 
@@ -68,18 +72,18 @@ The repository also includes unit tests, linting, Docker targets, issue template
 
 Make sure you have the following installed:
 
-- Node.js 12+ recommended for compatibility with the current Dockerfile and dependency set
-- npm
+- Node.js 26 LTS (see [`.nvmrc`](./.nvmrc); with nvm run `nvm use`)
+- npm 11+
 - Docker (optional, for containerized lint/test/build workflows)
 - `pre-commit` (optional, but recommended for contributors)
 
 ### Installation
 
 1. Clone the repository.
-2. Install dependencies:
+2. Install dependencies from the lockfile:
 
 ```bash
-npm install
+npm ci
 ```
 
 3. Create the runtime config file used by the app shell:
@@ -101,7 +105,7 @@ The app will usually be available at `http://localhost:3000`.
 
 ## Runtime Configuration
 
-This project loads runtime settings from `public/config.js`, which is included by `public/index.html` before the React application boots.
+This project loads runtime settings from `public/config.js`, which `index.html` loads as a plain (non-module, unbundled) script before the React application boots, so it can be swapped per environment without rebuilding.
 
 Typical values include:
 
@@ -125,13 +129,19 @@ Recommended practices:
 
 The following npm scripts are defined in [`package.json`](./package.json):
 
-- `npm start`: Run the development server.
-- `npm run build`: Create a production build.
-- `npm test`: Run the test suite.
-- `npm run test:coverage`: Run tests with coverage output.
+- `npm start`: Run the Vite development server on port 3000.
+- `npm run build`: Create a production build in `build/` (runs `generate-build-meta` first).
+- `npm run preview`: Serve the production build locally.
+- `npm test`: Run the Jest test suite.
+- `npm run test:coverage`: Run tests with coverage output (`coverage/lcov.info`).
+- `npm run typecheck`: Type-check the TypeScript sources with `tsc --noEmit`.
 - `npm run lint`: Run ESLint against `src/**/*.js`.
 - `npm run lint:fix`: Run ESLint with autofixes.
-- `npm run generate-build-meta`: Generate build metadata using `react-clear-cache`.
+- `npm run generate-build-meta`: Write `public/meta.json`, which `react-clear-cache` uses to detect new deployments.
+
+### Service worker
+
+Older builds (Create React App) registered a caching service worker at `/service-worker.js`. The app no longer uses one: `public/service-worker.js` is a self-destroying worker that clears those caches and unregisters itself for returning users. Serve it with `Cache-Control: no-cache` and keep it deployed.
 
 ---
 
@@ -162,8 +172,9 @@ Before opening a pull request, it is a good idea to run the core checks locally:
 
 ```bash
 npm run lint
-npm run test -- --watchAll=false
-npm run test:coverage
+npm test
+npm run typecheck
+npm run build
 ```
 
 This repository also includes a [`pre-commit` configuration](./.pre-commit-config.yaml) with checks such as:
@@ -180,6 +191,25 @@ To enable the hooks locally:
 pre-commit install
 pre-commit run --all-files
 ```
+
+---
+
+## Spec-Driven Development (Spec Kit)
+
+This repository is set up with [GitHub Spec Kit](https://github.com/github/spec-kit) for Claude Code.
+The project principles live in [`.specify/memory/constitution.md`](./.specify/memory/constitution.md), and the
+`/speckit-*` skills are in `.claude/skills/`.
+
+Typical flow for a new feature, run inside Claude Code from the repository root:
+
+1. `/speckit-specify <what and why>` writes `specs/NNN-feature/spec.md`.
+2. `/speckit-clarify` (optional) resolves ambiguities.
+3. `/speckit-plan <tech choices>` writes `plan.md`.
+4. `/speckit-tasks` writes `tasks.md`.
+5. `/speckit-analyze` (optional) checks consistency.
+6. `/speckit-implement` builds it.
+
+To upgrade: `specify self upgrade` then `specify integration upgrade claude`.
 
 ---
 
