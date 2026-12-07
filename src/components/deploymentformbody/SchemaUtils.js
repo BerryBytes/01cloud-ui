@@ -2,8 +2,8 @@ import Ajv from "ajv";
 import * as jsonpatch from "fast-json-patch";
 import { isEmpty, set } from "lodash";
 import YAML from "yaml";
+import { nullOptions } from "yaml/types";
 
-const { nullOptions } = require("yaml/types");
 nullOptions.nullStr = "";
 
 export function retrieveBasicFormParams(

@@ -8,7 +8,6 @@ import Provider from './provider/Provider'
 import Initalize from './initalize/Initalize'
 import Plan from './plan/Plan'
 import { createCluster, clearCreateCluster, clearNewClusterData, getClusterDetails, getProviderConfig, cancelWorkflow, redirectToCluster } from '../redux/actions'
-import { w3cwebsocket as W3CWebSocket } from "websocket";
 import { connect } from 'react-redux';
 import { sessionTokenSelector } from '../../login/redux/selectors';
 import ArrowBackIcon from "@material-ui/icons/ArrowBack";
@@ -122,7 +121,7 @@ export class CreateClusterMaster extends Component {
         if(this.state.ws !== null) return;
         this.setState({ newClusterId: id })
         const sessionToken = this.props.validSessionId;
-        var ws = new W3CWebSocket(window?.config?.REACT_APP_SOCKET_IO_ENDPOINT + "?token="+ sessionToken + "&room=cluster-" + id);
+        var ws = new WebSocket(window?.config?.REACT_APP_SOCKET_IO_ENDPOINT + "?token="+ sessionToken + "&room=cluster-" + id);
         ws.onopen = () => {
             console.log('WebSocket Client Connected');
             this.setState({ ws: ws });

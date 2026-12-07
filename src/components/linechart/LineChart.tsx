@@ -1,7 +1,6 @@
 import React from 'react';
 import { useTheme } from '@material-ui/core/styles';
 import useMediaQuery from '@material-ui/core/useMediaQuery';
-import 'chart.js';
 import { getDateInChartFormat } from '../../helpers/utils';
 import {
   LineChart,
@@ -62,7 +61,7 @@ const LineChartComponent = (props: LineChartProps) => {
                       ? [0, 1]
                       : [
                           0,
-                          (dataMax) => {
+                          (dataMax: number) => {
                             if (dataMax === Infinity || dataMax === -Infinity) {
                               return 0;
                             }

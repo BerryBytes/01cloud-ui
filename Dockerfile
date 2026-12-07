@@ -1,8 +1,7 @@
-FROM node:12-slim AS base
+FROM node:26-slim AS base
 WORKDIR /app
-COPY package.json .
-RUN npm install
-RUN npm i cheerio@1.0.0-rc.12
+COPY package.json package-lock.json ./
+RUN npm ci
 COPY . .
 
 
@@ -10,7 +9,7 @@ FROM base AS lint
 RUN npm run lint
 
 FROM base AS test
-RUN CI=true npm run test
+RUN CI=true npm test
 
 FROM base AS build
 ENV NODE_OPTIONS='--max_old_space_size=2560'

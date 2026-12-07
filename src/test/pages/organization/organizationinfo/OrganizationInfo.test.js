@@ -147,6 +147,10 @@ describe("OrganizationInfo", () => {
     });
 
     it("should render Organization Image in place of org image if valid name and valid Image", () => {
+      // The shared mock organization has no image, so give it one here.
+      component = setUp({
+        organizationInfo: { ...organizationInfo, image: "https://example.com/org.png" },
+      });
       const wrapper = findByTestAttr(component, "imageContainer").first();
       const ske = wrapper.find(Skeleton);
       const orgImage = findByTestAttr(wrapper, "orgImage");
@@ -154,7 +158,7 @@ describe("OrganizationInfo", () => {
       expect(ske.length).toBe(0);
       expect(orgImage.length).toBe(1);
       expect(dashImage.length).toBe(0);
-      expect(orgImage.props().src).toBe(organizationInfo.image);
+      expect(orgImage.props().src).toBe("https://example.com/org.png");
     });
 
     it("should render Skeleton if organization Name null/undefined", () => {
@@ -281,6 +285,8 @@ describe("OrganizationInfo", () => {
     });
 
     it("when leave organization button is clicked, ConfirmActionPopup should be opened", () => {
+      // The leave button is only shown to members who don't own the organization.
+      component.setProps({ userDetails: { id: organizationInfo.user_id + 1 } });
       const leaveButton = findByTestAttr(component, "leave");
 
       leaveButton.props().onClick();

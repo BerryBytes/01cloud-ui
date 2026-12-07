@@ -30,7 +30,7 @@ function Auth0Register({ dispatchRegisterAuth0 }: I_props) {
       await loginWithPopup();
 
       const token = await getAccessTokenSilently();
-      localStorage.setItem("X-Custom-Auth", token);
+      localStorage.setItem("X-Custom-Auth", token ?? "");
 
       dispatchRegisterAuth0(history);
     } catch (err) {

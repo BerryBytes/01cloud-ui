@@ -1,7 +1,8 @@
 import React, { useEffect } from "react";
 import { withTranslation,WithTranslation } from "react-i18next";
 import { connect,ConnectedProps } from 'react-redux';
-import { PieChart, Pie, Cell, Legend, LegendPayload } from 'recharts';
+import { PieChart, Pie, Cell, Legend } from 'recharts';
+import type { Payload as LegendPayload, Props as LegendContentProps } from 'recharts/types/component/DefaultLegendContent';
 import { getPieChartDataFormat } from '../../../../../helpers/utils'
 import { withStyles, createStyles } from '@material-ui/core/styles';
 import { Table, TableBody, TableContainer, TableHead, TableRow } from '@material-ui/core';
@@ -13,7 +14,7 @@ import { useTheme } from '@material-ui/core/styles';
 import useMediaQuery from '@material-ui/core/useMediaQuery';
 import { StyledTableCell } from "../../../../../components/styledtabelcell/StyledTabelCell"
 import { Dispatch } from "redux";
-import { PieLabelRenderProps ,LegendProps} from "recharts";
+import { PieLabelRenderProps } from "recharts";
 const COLORS = ['#0088FE', '#FF8042', '#00C49F', '#FFBB28'];
 
 const RADIAN = Math.PI / 180;
@@ -68,7 +69,7 @@ const StyledTableRow = withStyles((theme) =>
   }),
 )(TableRow);
 
-export const renderLegend = (props:LegendProps) => {
+export const renderLegend = (props: LegendContentProps) => {
   const { payload } = props;
   return (
     <TableContainer data-test="main-container">

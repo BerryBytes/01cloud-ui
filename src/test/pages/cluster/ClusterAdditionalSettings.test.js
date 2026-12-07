@@ -48,19 +48,6 @@ describe("ClusterAdditionalSettings test", () => {
     expect(additionalSettingsContainer).toHaveLength(1);
   });
 
-  describe("when expanded", () => {
-    beforeEach(() => {
-      const headerAvatar = shallow(
-        findByTestAttr(component, "additionalSettings-header").props().action
-      );
-
-      const expandButton = findByTestAttr(headerAvatar, "expand-button");
-
-      expandButton.props().onClick();
-    });
-
-  });
-
   it("when updatingClusterLabelsAndColor is true, backdrop loader should be rendered", () => {
     component.setProps({ updatingClusterLabelsAndColor: true });
 

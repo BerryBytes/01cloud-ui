@@ -29,6 +29,9 @@ describe('Login', () => {
     let wrapper;
 
     beforeEach(() => {
+        // The component closes the OAuth popup; in jsdom that tears down the
+        // document, so keep the window open for the rest of the suite.
+        jest.spyOn(window, 'close').mockImplementation(() => {});
         wrapper = setup({})
     })
 

@@ -72,22 +72,7 @@ const setup = props => {
         expect(wrapper.length).toBe(1);
       });
       
-    describe("region selected", () =>{
-        beforeEach(() =>{
-            component=setup({
-                fetchingRegion: false,
-                regions:[{name:"us-east"}],
-                cluster:[{name:"demo"}],
-              })
-            let wrapper = findByTestAttr(component, "select-region");
-            wrapper.props().onChange({target :{
-                value:"us-east"
-              }})
-
-        })
-
-    })
-    describe("cluster selected", () =>{
+describe("cluster selected", () =>{
         beforeEach(() =>{
             component=setup({
                 fetchingRegion: false,

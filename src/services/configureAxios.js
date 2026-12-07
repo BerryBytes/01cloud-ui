@@ -4,19 +4,9 @@ import { RESTAPI_ENDPOINT } from "../constants/general";
 import { logoutSuccess } from "../pages/login/redux/actions";
 import createStore from "../redux/createStore";
 import toast, { clearNotifications } from "../components/toast/Toast";
-import axiosRetry from "axios-retry";
+import attachRetry from "./retryRequest";
 
-axiosRetry(axios, {
-  retryDelay: (retryCount) => {
-    return retryCount * 1000;
-  },
-  retryCondition: (error) => {
-    return (
-      axiosRetry.isNetworkOrIdempotentRequestError(error) ||
-      error.code === "ECONNABORTED"
-    );
-  },
-});
+attachRetry(axios);
 
 export default () => {
   axios.defaults.baseURL = RESTAPI_ENDPOINT;
@@ -26,10 +16,15 @@ const { store } = createStore();
 
 axios.interceptors.request.use(
   function (config) {
-    config.headers["X-API-VERSION"] = "v2";
- if (window?.config?.REACT_APP_AUTH0_MODE?.toLowerCase() !== "legacy") {
-  config.headers["X-CUSTOM-AUTH"] = window.localStorage.getItem("X-Custom-Auth");
-}
+    config.headers.set("X-API-VERSION", "v2");
+    if (window?.config?.REACT_APP_AUTH0_MODE?.toLowerCase() !== "legacy") {
+      // axios 1.x omits null headers (axios 0.19 sent the string "null"), so
+      // only send the header when a token is stored.
+      const customAuth = window.localStorage.getItem("X-Custom-Auth");
+      if (customAuth) {
+        config.headers.set("X-CUSTOM-AUTH", customAuth);
+      }
+    }
     return config;
   },
   function (error) {

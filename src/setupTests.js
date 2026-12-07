@@ -8,4 +8,10 @@ import '@testing-library/jest-dom';
 import { TextEncoder, TextDecoder } from "util";
 global.TextEncoder = TextEncoder;
 global.TextDecoder = TextDecoder;
+// jsdom has no ResizeObserver; apexcharts and recharts need one.
+global.ResizeObserver = class ResizeObserver {
+  observe() {}
+  unobserve() {}
+  disconnect() {}
+};
 configure({ adapter: new Adapter() });
