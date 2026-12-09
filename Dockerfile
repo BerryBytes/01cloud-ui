@@ -17,7 +17,4 @@ RUN npm run build
 
 FROM zeronecloud/nginx:latest AS final
 
-RUN addgroup -S app && adduser -S app -G app && chown -R app:app /app
-USER app
-
 COPY --from=build /app/build/ /usr/share/nginx/html/
