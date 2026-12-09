@@ -123,7 +123,6 @@ describe("Create Cluster-Provider Component", () => {
     });
   });
 
-
   describe("Provider as gcp", () => {
     beforeEach(() => {
       component.setState({ provider: AppConstants.ClusterProvider.GCP });

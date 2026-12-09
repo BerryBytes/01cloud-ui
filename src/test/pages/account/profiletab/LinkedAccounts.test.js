@@ -231,7 +231,6 @@ describe("Linked Accounts Section", () => {
             expect(handleServiceSelection).toHaveBeenCalled()
         })
 
-
         describe('when linked account is present in github', () => {
             beforeEach(() => {
                 component = itemSetup({

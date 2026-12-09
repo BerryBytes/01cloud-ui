@@ -294,7 +294,6 @@ describe("EnvironmentInfo Unit Test", () => {
         component = setUp(props, {});
       });
 
-
       it("should render correct environment plugin image", () => {
         const parrent = findByTestAttr(component, "title-handler")
         const titleImage = shallow(parrent.props().image)
@@ -321,7 +320,6 @@ describe("EnvironmentInfo Unit Test", () => {
       it("actions menu should be opened", () => {
         const parrent = findByTestAttr(component, "title-handler");
         const titleAction = mount(parrent.props().actionItem);
-
 
         const actionsMenu = titleAction.find(Menu);
         expect(actionsMenu.length).toBe(1);
@@ -358,7 +356,6 @@ describe("EnvironmentInfo Unit Test", () => {
         const tab = findByTestAttr(component, "insight");
         expect(tab.length).toBe(1);
       });
-
 
       it("should render Addons tab on both template/non-template env", () => {
         const tab = findByTestAttr(component, "addons");
@@ -746,8 +743,6 @@ describe("EnvironmentInfo Unit Test", () => {
 
       expect(initiateFetchPackageStatus).toHaveBeenCalled();
     });
-
-
 
     it("if secret patcher and argo package is installed, cicd tab should not rendered", () => {
       const packageStatus = {};

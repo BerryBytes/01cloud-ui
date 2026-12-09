@@ -339,9 +339,6 @@ describe("InitContainerCreate component", () => {
         expect(deleteInitContainer).toHaveBeenCalled();
       });
 
-
-
-
     });
   });
 });

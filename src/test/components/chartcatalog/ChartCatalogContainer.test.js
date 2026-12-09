@@ -47,7 +47,6 @@ describe("ChartCatalogContainer Component", () => {
     expect(wrapper.length).toBe(1);
   });
 
-
   it("should render the skeletons if chart catalog data is not available", () => {
     const wrapper = findByTestAttr(component, "loading-skeleton");
     expect(wrapper.length).toBe(8);

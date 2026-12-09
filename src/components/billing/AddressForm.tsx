@@ -22,7 +22,10 @@ import { AppConstants } from "../../constants/appconstants";
 import { Dispatch } from "redux";
 import { AddressFormModel, UserModel, CountryModel } from "../../models/Account.model"
 
-const countries = require("../../constants/country-states.json");
+import countryStates from "../../constants/country-states.json";
+
+// The JSON was loaded with require() before, so it was typed as any.
+const countries: any = countryStates;
 
 type Props = {
   updateAddress: AddressFormModel,

@@ -46,12 +46,10 @@ describe("BillingHistory Component", () => {
     expect(wrapper.length).toBe(1);
   });
 
-
   it("should open the collapse container by default", () => {
     const collapse = findByTestAttr(component, "collapse-container");
     expect(collapse.props().in).toBe(true);
   });
-
 
   it("should render no history label if billing history is empty", () => {
     component = setup({ paymentHistory: [] });

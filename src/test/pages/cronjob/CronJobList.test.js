@@ -194,9 +194,6 @@ describe("Environment JobsTab Unit Test", () => {
       );
     });
 
-
-
-
     it("should render Create Job button with Write role", () => {
       component.setProps(
         {
@@ -211,12 +208,6 @@ describe("Environment JobsTab Unit Test", () => {
         }
       );
     });
-
-
-
-
-
-
 
     it("should render cron job lists  container", () => {
       component.setProps(
@@ -263,12 +254,6 @@ describe("Environment JobsTab Unit Test", () => {
         expect(cronJobCards.length).toBe(cronjobList.length);
       });
 
-
-
-
-
-
-
       it("on active status toggle, className prop should be based on role", () => {
         component.setProps({ envRole: { name: "Admin" } });
         
@@ -301,21 +286,6 @@ describe("Environment JobsTab Unit Test", () => {
 
         expect(component.state().isSuspendConfirmPopupOpen).toBeTruthy();
       });
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
     });
 

@@ -55,8 +55,6 @@ describe("SettingsTab Component", () => {
 		expect(wrapper.length).toBe(0);
 	});
 
-
-
 	it("checking if Save button is enabled if checked is true", () => {
 		component.setProps({envRole: {...envRole, name:"Admin"}})
 		let wrapper = findByTestAttr(component, "save-btn");

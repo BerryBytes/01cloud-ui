@@ -57,7 +57,6 @@ export const PrivateRoute = ({ component: Component, location, hasValidSession, 
   const theme = useTheme();
   const [ sideBarOpen, setSideBarOpen ] = React.useState(false);
   const isMobile = useMediaQuery(theme.breakpoints.down('xs'), { noSsr: true });
-  
 
   const handleDrawerOpen = () => {
     setSideBarOpen(true);
@@ -66,7 +65,6 @@ export const PrivateRoute = ({ component: Component, location, hasValidSession, 
   const handleDrawerClose= () => {
     setSideBarOpen(false);
   };
-
 
   const polling = {
     enabled: false

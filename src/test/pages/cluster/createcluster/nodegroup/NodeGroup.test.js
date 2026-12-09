@@ -451,7 +451,6 @@ describe("Create Cluster-NodeGroup  Component", () => {
     expect(wrapper.length).toBe(1);
   });
 
-
   it("should render the minimum node count select field", () => {
     const wrapper = findByTestAttr(component, "min-node-input");
     expect(wrapper.length).toBe(1);

@@ -405,8 +405,6 @@ handleDecreaseReplica = () => {
 
     setMaxReplicaLimit = (availableResources) => {
         const currentResource = this.state.systemDetail?.resource;
-        if(this.props.edit){
-        }
         const _max_replica =  parseInt(Math.min(availableResources?.cpu / currentResource?.cores, availableResources?.memory / currentResource?.memory  ))
         this.setState({
             max_replica_limit: _max_replica
@@ -554,7 +552,6 @@ handleDecreaseReplica = () => {
             this.props.handleResourceUpdate(this.state.systemDetail)
         }
     }
-
 
     handleUpdateVpa = (updateVpa) => {
         this.setState({

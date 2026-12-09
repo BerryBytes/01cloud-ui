@@ -68,13 +68,4 @@ describe("User Permissions tab", () => {
 		})
 	})
 
-
-
-
-
-
-
-
-
-
 });

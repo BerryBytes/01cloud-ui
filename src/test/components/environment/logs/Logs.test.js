@@ -198,7 +198,6 @@ describe("Logs Component unit test", () => {
             expect(wrapper.length).toBe(1);
         });
 
-
         it("should render logMessages", () => {
             const message = logs.map((item) => {
                 return item.PodName === pods[0].Label

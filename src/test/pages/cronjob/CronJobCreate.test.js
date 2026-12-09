@@ -207,10 +207,6 @@ describe("CronJobCreate component", () => {
     expect(wrapper.length).toBe(0);
   });
 
-
-
-
-
   it("should render the cron job 'Create' button without fail", () => {
     const wrapper = findByTestAttr(component, "create-btn");
     
@@ -267,10 +263,6 @@ describe("CronJobCreate component", () => {
     expect(clearCreateCronJob).toHaveBeenCalled();
     expect(clearCronJobDetails).toHaveBeenCalled();
   });
-
-
-
-
 
   it("if source is 2 and cronJobDetails not available, fetching-loader should be rendered", () => {
     component.setState({ source: 2 });

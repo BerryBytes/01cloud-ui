@@ -230,13 +230,6 @@ describe("UserVariablesTable Component", () => {
     expect(wrapper.length).toBe(0);
   });
 
-
-
-
-
-
-
-
   it("should not render the table for system variables if no system variables available", () => {
     component.setProps({ systemVariables: [] });
     const wrapper = findByTestAttr(component, "system-var-table");

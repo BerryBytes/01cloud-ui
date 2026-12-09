@@ -1,6 +1,5 @@
 import React, { Component } from "react";
 import { connect } from "react-redux";
-import { w3cwebsocket as W3CWebSocket } from "websocket";
 import {
   getWorkflowLog,
   updateClusterPackageStatus,
@@ -52,7 +51,7 @@ export class ClusterWS extends Component {
     if (this.state.ws !== null) return;
     let $this = this;
     const sessionToken = this.props.validSessionId;
-    var ws = new W3CWebSocket(
+    var ws = new WebSocket(
       window?.config?.REACT_APP_SOCKET_IO_ENDPOINT +
         "?token=" +
         sessionToken +
@@ -99,7 +98,6 @@ export class ClusterWS extends Component {
                 ...nsData,
               },
             };
-
 
             this.props.updateClusterPackageStatus(newStatus);
           } else if (_data.type === "operator-status") {

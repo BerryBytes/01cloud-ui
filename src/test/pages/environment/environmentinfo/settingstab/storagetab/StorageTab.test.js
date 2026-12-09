@@ -137,8 +137,6 @@ describe("Storage tab main container", () => {
       expect(wrapper.length).toBe(2);
     });
 
-
-
     it("Only 1 menu option (Edit) should show for template environment", () => {
       component.setProps({
         environmentDetails: null,

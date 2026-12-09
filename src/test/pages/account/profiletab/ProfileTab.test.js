@@ -41,8 +41,6 @@ describe("Profile Section", () => {
     const wrapper = findByTestAttr(comp, "main-container");
     expect(wrapper.length).toBe(1);
   })
-  
-  
 
   it("should render the DELETE ACCOUNT button without error", () => {
     const wrapper = findByTestAttr(comp, "da-button");

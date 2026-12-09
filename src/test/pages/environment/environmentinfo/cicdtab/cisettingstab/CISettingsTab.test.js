@@ -47,7 +47,6 @@ describe("CI/CD SettingsTab", () => {
 		component.unmount()
 	})
 
-
 	it("should render the push-switch without fail", () => {
 		const wrapper = findByTestAttr(component, "push-switch");
 		expect(wrapper.length).toBe(1);
@@ -211,13 +210,11 @@ describe("CI/CD SettingsTab", () => {
 		wrapper.props().onClick()
 	})
 
-
 	it("should call handleEmails on email input ", () =>{
 		component.setState({ email_notification : {} });
 		const wrapper = findByTestAttr(component, "email-input");
 		wrapper.props().handleEmails()
 	})
-
 
 	it("should call agreeSettingsSaveHandler on confirm Action popup", () =>{
 		component.setState({isTag:true})

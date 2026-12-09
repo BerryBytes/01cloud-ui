@@ -90,7 +90,6 @@ describe("Overview Tab Test", () => {
     const header = wrapper.find(CardHeader)
     expect(header.length).toBe(1);
   });
-  
 
   describe("Do not Have environementState as props", () => {
     it("shouldn't render overviewcard", () => {
@@ -158,13 +157,10 @@ describe("Overview Tab Test", () => {
         component = setUp(props);
       });
 
-
-
       it("shouldn't render Start now Button", () => {
         const wrapper = findByTestAttr(component, "startNowButton");
         expect(wrapper.length).toBe(0);
       });
-
 
       it("should render OverviewInsights component with Ready True", () => {
         const wrapper = component.find(OverviewInsights)
@@ -197,7 +193,6 @@ describe("Overview Tab Test", () => {
         const wrapper = findByTestAttr(component, "startNowButton");
         expect(wrapper.length).toBe(0);
       });
-
 
       it("should render Overview Insight Container with Ready True", () => {
         const oldProps = component.instance().props;
@@ -233,7 +228,6 @@ describe("Overview Tab Test", () => {
         const wrapper = findByTestAttr(component, "cnameLink");
         expect(wrapper.length).toBe(0);
       });
-
 
       it("shouldn't render Domain Setting Link", () => {
         const wrapper = findByTestAttr(component, "domainSettingLink");

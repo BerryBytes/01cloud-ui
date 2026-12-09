@@ -236,12 +236,6 @@ describe("Testing of Subscription Form", () => {
     expect(field.length).toBe(1);
   });
 
-
-
-
-
-
-
   it("should pass 'in' prop to project Collapse as showProject", () => {
     const wrapper = findByTestAttr(formik.dive(), "project-collapse");
     expect(wrapper.length).toBe(1);

@@ -39,7 +39,6 @@ const setUp = (props = {}, state) => {
   return component;
 };
 
-
 const envWorkflows = [
   {
     Workflow: {
@@ -82,7 +81,6 @@ describe("CI Tab Unit Test", () => {
     const wrapper = findByTestAttr(component, "build-btn");
     expect(wrapper.length).toBe(0);
   });
-  
   
   it("should not render the CICD card skeleton if build isn't triggered", () => {
     const wrapper = findByTestAttr(component, "ci-card-skel");
@@ -137,9 +135,6 @@ describe("CI Tab Unit Test", () => {
     expect(component.state().currentWorkFlowIsStale).toBe(false)
 
   });
-
-
-
   
   it("should call loadMore on infinite-scroll", () =>{
     component.setProps({envWorkflows:envWorkflows, })
@@ -159,7 +154,6 @@ describe("CI Tab Unit Test", () => {
     const wrapper = findByTestAttr(component, "no-prev-builds");
     expect(wrapper.length).toBe(1);
   })
-
 
   it("should call handleStopDisAgreeHandler on ConfirmActionPopup",() =>{
     const wrapper = findByTestAttr(component, "confirm-popup")

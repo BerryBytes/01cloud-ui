@@ -64,7 +64,6 @@ describe("ClusterTab component" , () => {
         expect(wrapper.length).toBe(0);
     });
 
-
     it("should render 8 Tab component ", () => {
         const tab = component.find(Tab)
         expect(tab.length).toBe(0);

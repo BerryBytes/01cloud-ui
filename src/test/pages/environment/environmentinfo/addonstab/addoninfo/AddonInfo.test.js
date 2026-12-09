@@ -264,8 +264,6 @@ describe("Addon Info Unit Test", () => {
       expect(clearPluginVersionConfig).toHaveBeenCalled()
     })
 
-
-
     it("should fetchPlugInVersionConfig when pluginVersionConfig's type is null", () =>{
       component = setupMount({pluginVersionConfig: {type:null}})
       expect(fetchPlugInVersionConfig).toHaveBeenCalled()

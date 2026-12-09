@@ -55,7 +55,7 @@ describe("Add DNS Popup Component", () => {
     component.setState({ src: {} });
     const wrapper = findByTestAttr(component, "react-crop");
     expect(wrapper.length).toBe(1);
-    wrapper.props().onImageLoaded({image: "/image"})
+    wrapper.props().onImageLoaded(document.createElement('img'))
     wrapper.props().onComplete( {
       unit: '%',
       width: 50,

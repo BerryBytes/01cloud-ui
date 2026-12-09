@@ -184,8 +184,6 @@ describe("ClusterList component", () => {
 		expect(mockCall).toHaveBeenCalled();
 	});
 
-
-
 	it("should not display the 'Active' button if cluster list is empty", () => {
 		component.setProps({clusterList: []})
 		const wrapper = findByTestAttr(component, "active-btn");
@@ -457,7 +455,6 @@ describe("ClusterList component", () => {
 			expect(component.state().mode).toBe(2)
 		});
 
-
 		it("should display correct cluster version", () => {
 			const wrapper = findByTestAttr(component, "cluster-version");
 			expect(wrapper.text()).toBe("1.17.12-gke.1501");
@@ -467,7 +464,6 @@ describe("ClusterList component", () => {
 			const wrapper = findByTestAttr(component, "cluster-created");
 			expect(wrapper.length).toBe(0);
 		});
-
 
 		it("should display the cluster menu", () => {
 			const wrapper = findByTestAttr(component, "cluster-menu");

@@ -6,7 +6,6 @@ import SliderParam from "./SliderParam";
 import Subsection from "./Subsection";
 import TextParam from "./TextParam";
 
-
 export default function Param({
   appValues,
   param,

@@ -49,8 +49,6 @@ describe("Breadcrumb unit test", () => {
 		expect(wrapper.props().to).toBe("/projects");
 	});
 
-
-
 	it("shouldn't display other nested links in breadcrumb if breadcrumb data is empty", () => {
 		component.setProps({ breadcrumbData: [] });
 		const wrapper = findByTestAttr(component, "breadcrumb-links");

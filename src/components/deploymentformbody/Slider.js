@@ -2,7 +2,6 @@ import React from "react";
 import { Handles, Rail, 
   Slider as ReactSlider, Tracks } from "react-compound-slider";
 
-
 const sliderStyle = {
   margin: "1.2em",
   position: "relative",

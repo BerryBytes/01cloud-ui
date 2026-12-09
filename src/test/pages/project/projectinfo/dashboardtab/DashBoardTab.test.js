@@ -279,8 +279,6 @@ describe("Project Info - Apps Tab Unit Test", () => {
         expect(wrapper.length).toBe(0);
     });
 
-
-
     it("should not render repo url for template app", () => {
         const wrapper = findByTestAttr(cardComponent, "appRepoUrl");
         expect(wrapper.length).toBe(0);

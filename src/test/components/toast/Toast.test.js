@@ -22,7 +22,6 @@ describe("unit test for toast component", () => {
         expect(ToastConfig.error("error", 4000))
     })
 
-
     it("unit test for clearNotifications function", () =>{
     expect(clearNotifications())
     })

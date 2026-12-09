@@ -107,7 +107,6 @@ describe("DeploymentForm", () => {
         wrapper.props().setValuesModifiedTrue("test")
     })
 
-
     it("should render create env button", () => {
         const wrapper = findByTestAttr(component, "create-env-button")
         expect(wrapper.length).toBe(1)
@@ -118,10 +117,6 @@ describe("DeploymentForm", () => {
         wrapper.props().onClick()
         expect(createHelmEnvironment).toHaveBeenCalled()
     })
-
-
-
-
 
     it("should render BackdropLoader when fetchingChartVersions is true ", () =>{
         component.setProps({fetchingChartVersions:true})

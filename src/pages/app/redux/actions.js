@@ -56,7 +56,6 @@ const fetchEnvironmentsByAppId = (id, isHelm) => ({
 	data: { id, isHelm }
 })
 
-
 const fetchPluginDetailsById = (id) => ({
 	type: FETCH_PLUGIN_DETAIL,
 	data: { id }
@@ -110,7 +109,6 @@ const fetchGITBranches = (jsonBody, type, orgName, repoName) => ({
 	type: FETCH_GIT_BRANCHES,
 	data: { jsonBody, type, orgName, repoName }
 })
-
 
 const resetIsGITNotAuthorized = () => ({
 	type: RESET_GIT_AUTHORIZATION

@@ -26,7 +26,7 @@ function Auth0Login() {
     if (hasDispatched) return; // Prevent multiple dispatches
     try {
       const token = await getAccessTokenSilently();
-      localStorage.setItem('X-Custom-Auth', token);
+      localStorage.setItem('X-Custom-Auth', token ?? '');
       dispatch(loginAuth0(history, ()=>{
         delayCallback(rest.logout, 3000)
       }));

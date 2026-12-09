@@ -22,10 +22,6 @@ describe("CicdTab Tab Component", () => {
         expect(wrapper.length).toBe(1);
     });
 
-
-
-
-
     it("shouldn't render ci expand if service_type is 2", () => {
         component.setProps({
             serviceType: 2

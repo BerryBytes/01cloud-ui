@@ -101,7 +101,6 @@ describe("PodInfo test", () => {
     expect(containerOverViewCard.props().restartCount).toBe(restartCount);
   });
 
-
   it("should render ActivityLogs with correct props", () => {
     const activityLogs = component.find(ActivityLogs);
 
@@ -252,7 +251,7 @@ describe("PodInfo test", () => {
       });
 
       it("should call fetchContainerLogsUrl", () => {
-        expect(fetchContainerLogsUrl).toBeCalledWith(
+        expect(fetchContainerLogsUrl).toHaveBeenCalledWith(
           {
             env_id: environmentId,
             pod_name: podInfo.name,
@@ -288,7 +287,7 @@ describe("PodInfo test", () => {
 
         containerLogs.props().handleLaunchExternalLogs();
 
-        expect(fetchContainerLogsUrl).toBeCalledWith(
+        expect(fetchContainerLogsUrl).toHaveBeenCalledWith(
           {
             env_id: environmentId,
             pod_name: podInfo.name,
@@ -319,7 +318,7 @@ describe("PodInfo test", () => {
           logLinesSelect.props().onChange({ target: { value: "100" } });
         });
 
-        expect(fetchContainerLogsUrl).toBeCalledWith(
+        expect(fetchContainerLogsUrl).toHaveBeenCalledWith(
           {
             env_id: environmentId,
             pod_name: podInfo.name,
@@ -421,7 +420,7 @@ describe("PodInfo test", () => {
       });
 
       it("should call fetchContainerWebshellUrl", () => {
-        expect(fetchContainerWebshellUrl).toBeCalledWith(
+        expect(fetchContainerWebshellUrl).toHaveBeenCalledWith(
           {
             env_id: environmentId,
             pod_name: podInfo.name,
@@ -465,7 +464,7 @@ describe("PodInfo test", () => {
 
         containerWebShell.props().handleLaunchExternalShell();
 
-        expect(fetchContainerWebshellUrl).toBeCalledWith(
+        expect(fetchContainerWebshellUrl).toHaveBeenCalledWith(
           {
             env_id: environmentId,
             pod_name: podInfo.name,
@@ -589,4 +588,3 @@ describe("PodInfo test", () => {
     expect(clearPodEvents).toHaveBeenCalled();
   });
 });
-

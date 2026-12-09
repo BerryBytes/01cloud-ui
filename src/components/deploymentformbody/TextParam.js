@@ -2,7 +2,6 @@ import { isEmpty, isNumber } from "lodash";
 import React, { useEffect, useState } from "react";
 import { TextField } from '@material-ui/core';
 
-
 export function TextParam({ id, param, label, inputType, handleBasicFormParamChange }) {
   const [value, setValue] = useState((param.value || ""));
   const [valueModified, setValueModified] = useState(false);

@@ -76,6 +76,4 @@ describe('Org Subscription Card', () => {
         expect(wrapper.text()).toBe('test ClusterLabel')
     })
 
-
-
 })

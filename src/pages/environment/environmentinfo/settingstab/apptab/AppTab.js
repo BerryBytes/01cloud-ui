@@ -27,7 +27,6 @@ class AppTab extends Component {
         }
     }
 
-
     handleLive = () => {
     };
 

@@ -147,7 +147,6 @@ describe("Storage Popup", () => {
     expect(wrapper.length).toBe(1)
   })
 
-
   it('should render the agree button without error', () => {
     const wrapper = findByTestAttr(component, "agree-button")
     expect(wrapper.length).toBe(1)

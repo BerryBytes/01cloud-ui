@@ -7,7 +7,6 @@ import AdvancedDeploymentForm from "./AdvancedDeploymentForm";
 import BasicDeploymentForm from "./BasicDeploymentForm";
 import { Grid, FormControl, RadioGroup, FormControlLabel, Radio } from "@material-ui/core";
 
-
 export function DeploymentFormBody({
   deploymentEvent,
   selected,
@@ -60,9 +59,6 @@ export function DeploymentFormBody({
   const shouldRenderBasicForm = () => {
     return Object.keys(basicFormParameters).length > 0;
   };
-
-
-
 
   const handleChangeViewType = (e) => {
     setViewType(e.target.value);

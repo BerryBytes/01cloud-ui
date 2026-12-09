@@ -238,8 +238,6 @@ describe("ProjectInfo Unit Test", () => {
         expect(wrapper.length).toBe(1);
     });
 
-
-
     it("should render Dashboard icon if no project image", () => {
       const projectDetails = {
         name: "test"
@@ -266,8 +264,6 @@ describe("ProjectInfo Unit Test", () => {
       const wrapper = findByTestAttr(comp, "project-username");
       expect(wrapper.props().label).toBe("first last");
     });
-
-
 
     it("should render tabs container", () => {
         const wrapper = findByTestAttr(comp, "tabsContainer");

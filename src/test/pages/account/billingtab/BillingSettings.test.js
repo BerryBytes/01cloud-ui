@@ -106,8 +106,6 @@ describe("BillingSettings Component", () => {
 
   });
 
-
-
   it("should call handleUpdate on Update button click", () => {
     const preventDefault = jest.fn()
     component = setup({ paymentThreshold: { active: true },updatePaymentThreshold:preventDefault });

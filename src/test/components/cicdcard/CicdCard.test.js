@@ -89,9 +89,6 @@ describe("CicdCard test", () => {
       expect(wrapper.length).toBe(1);
     });
 
-
-
-
     it("should show correct author name in the card", () => {
       const wrapper = findByTestAttr(component, "author-name");
       expect(wrapper.text()).toBe("James Smith");
@@ -225,19 +222,6 @@ describe("CicdCard test", () => {
       expect(wrapper.length).toBe(0);
     });
 
-
-
-
-
-
-
-    
-
-
-
-
-
-
     describe("when source is 2", () => {
       beforeEach(() => {
         component = setup({
@@ -256,8 +240,6 @@ describe("CicdCard test", () => {
         const repoTag = findByTestAttr(component, "repo-tag");
         expect(repoTag).toHaveLength(0);
       });
-
-
 
       it("should render cluster version and region", () => {
         const clusterVerion = findByTestAttr(component, "cluster-version");

@@ -1,6 +1,5 @@
 import React, { Component } from "react";
 import { connect } from "react-redux";
-import { w3cwebsocket as W3CWebSocket } from "websocket";
 import {
     clearCIBuildTriggered,
     fetchEnvWorkflowLogByName,
@@ -98,7 +97,7 @@ export class WebSocketConnection extends Component {
             room = "helm-env-" + id
         }
         const sessionToken = this.props.validSessionId;
-        var ws = new W3CWebSocket(
+        var ws = new WebSocket(
             window?.config?.REACT_APP_SOCKET_IO_ENDPOINT +
                 "?token=" +
                 sessionToken +

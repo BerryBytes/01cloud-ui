@@ -37,7 +37,6 @@ export const UPDATE_BACKUP_LIST = `${ BACKUP_PREFIX }/UPDATE_BACKUP_LIST`
 export const CLEAR_BACKUP_RESTORE_DETAIL = `${ BACKUP_PREFIX }/CLEAR_BACKUP_RESTORE_DETAIL`
 export const CLEAR_BACKUP_SETTINGS = `${ BACKUP_PREFIX }/CLEAR_BACKUP_SETTINGS`
 
-
 export const fetchBackupList = (eId, isHelm) => ({
 	type: FETCH_BACKUP_LIST,
 	data: { eId, isHelm }
@@ -90,5 +89,3 @@ export const updateBackupList = (jsonBody, isHelm) => ({
 	type: UPDATE_BACKUP_LIST,
 	data: { jsonBody, isHelm }
 })
-
-

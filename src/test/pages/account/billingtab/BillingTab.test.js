@@ -31,7 +31,6 @@ describe("BillingTab Component", () => {
     expect(wrapper.length).toBe(1);
   });
 
-
   it("should render the payment summary section without error", () => {
     const wrapper = findByTestAttr(component, "payment-summary");
     expect(wrapper.length).toBe(1);

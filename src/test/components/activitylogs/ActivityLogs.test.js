@@ -123,7 +123,6 @@ describe("Activity Logs Component", () => {
       expect(wrapper.text()).toBe(logrowProps.log.Type);
     });
 
-
     it("should show correct log message", () => {
       const wrapper = findByTestAttr(logRowComp, "log-message");
       expect(wrapper.text()).toBe(logrowProps.log.Message);

@@ -148,7 +148,6 @@ export function TicketDetail(props) {
     };
   }, []);
 
-
   const setFiles = (files) => {
     setFile(files);
     if (files.length > 0) {

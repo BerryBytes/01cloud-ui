@@ -126,7 +126,6 @@ describe("OrganizationSwitch Component", () => {
     expect(wrapper.props().src).toBe("/images/logos/logo-blue.svg");
   });
 
-
   it("should route to '/organization/create' when clicked on 'Create Organization' button", () => {
     const wrapper = findByTestAttr(component, "create-org-link");
     expect(wrapper.props().to).toBe("/organization/create");

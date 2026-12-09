@@ -245,14 +245,12 @@ describe("ClusterStorage component", () => {
       expect(nameInfo.length).toBe(0);
     });
 
-
     describe("Card Avatar", () => {
       it("should render card-avatar", () => {
         const header = component.find(CardHeader);
         const avatar = header.props().action;
         expect(avatar).toBeTruthy();
       });
-
 
     });
     describe("Card Title", () => {
@@ -306,7 +304,6 @@ describe("ClusterStorage component", () => {
         expect(header.props().action).toBeFalsy;
       });
 
-
     });
 
     describe("Card Content", () => {
@@ -315,7 +312,6 @@ describe("ClusterStorage component", () => {
         const wrapper = findByTestAttr(component, "registryinfo-container");
         expect(wrapper.length).toBeGreaterThanOrEqual(1);
       });
-
 
     });
   });

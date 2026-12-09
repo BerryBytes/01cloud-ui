@@ -48,6 +48,7 @@ function callGetAlertLists(sessionToken, payload) {
       
       yield put({ type: GET_ALERT_RULES_SUCCESS, data });
     } catch (error) {
+      // The request failed; this saga ignores the error on purpose.
     }
   }
 
@@ -141,6 +142,7 @@ function callGetAlertLists(sessionToken, payload) {
       yield call(getAlertLists, sessionToken , payload);
       yield put({ type: NOTIFI_ALERT_LIST_SUCCESS, data });
     } catch (error) {
+      // The request failed; this saga ignores the error on purpose.
     }
   }
 

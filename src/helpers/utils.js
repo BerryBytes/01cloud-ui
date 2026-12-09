@@ -34,7 +34,6 @@ export const getDiffBetweenDates = (_date1, _date2) => {
    var sec = (msec % 60000) / 1000;
    var mins = Math.floor(msec / 60000);
 
-
    if (mins > 0) finalString = mins + 'm';
    if (sec > 0) finalString += ' ' + Math.round(sec) + 's';
 
@@ -312,7 +311,6 @@ export const formatSizeUnits = (data, type) => {
    }
    return dividingObject;
 }
-
 
 export const flatten = (obj, prefix = '', res = {}) =>
    Object.entries(obj).reduce((r, [key, val]) => {

@@ -42,7 +42,6 @@ import {TabPanel} from "../../../components/tabpanel/TabPanel"
 import { fetchProjectRole } from "../../project/redux/actions";
 import PodsOverview from "../../pods/PodsOverview"
 
-
 /* istanbul ignore next */
 const useStyles = makeStyles((theme) => ({
     header: {
@@ -67,8 +66,6 @@ function a11yProps(index) {
         'aria-controls': `simple-tabpanel-${index}`,
     };
 }
-
-
 
 export const HelmEnvironmentInfo = (props) => {
     const [isConfirmPopupOpen, setIsConfirmPopupOpen] = React.useState(false)
@@ -190,9 +187,6 @@ export const HelmEnvironmentInfo = (props) => {
         props.fetchEnvRole(environmentId)
     }
 
-
-
-
     /* Initial Render call */
     React.useEffect(() => {
         props.fetchRolesAction();
@@ -268,9 +262,6 @@ export const HelmEnvironmentInfo = (props) => {
         }
     }, [props.helmEnvironmentDetails?.version, props.helmEnvironmentDetails?.other_version])
 
-
-
-
     const startEnvCall = () => {
         handleMenuClose();
         setStartEnvPopupOpen(true)
@@ -316,7 +307,6 @@ export const HelmEnvironmentInfo = (props) => {
         return getStatusColor(helmEnvironmentState?.state);
     }, [props.helmEnvironmentState])
 
-
     let tabIndexes = React.useMemo(() => {
         return {
             Overview: 0,
@@ -325,7 +315,6 @@ export const HelmEnvironmentInfo = (props) => {
             Settings: 3
         }
     }, [])
-
 
     const getImage = () => {
         const { helmEnvironmentDetails: _helmEnvironmentDetails } = props;

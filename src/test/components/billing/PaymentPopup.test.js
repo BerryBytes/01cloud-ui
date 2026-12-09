@@ -69,11 +69,6 @@ describe("Payment Popup Component", () => {
     expect(wrapper.length).toBe(1);
   });
 
-
-
-
-
-
   it("should render correct number of gateway buttons", () => {
     component.setProps({
       gatewayData: [

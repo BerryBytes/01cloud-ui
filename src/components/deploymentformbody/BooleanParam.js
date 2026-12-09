@@ -1,7 +1,6 @@
 import React from "react";
 import Switch from '@material-ui/core/Switch';
 
-
 export function BooleanParam({ id, param, label, handleBasicFormParamChange }) {
   const handleChange = (event) => {
     handleBasicFormParamChange(param)(event);

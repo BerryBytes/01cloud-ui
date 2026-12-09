@@ -48,7 +48,6 @@ describe("Header component", () => {
     expect(wrapper.length).toBe(1);
   });
 
-
   describe("Notification Component", () => {
 
     it("should render the notification button without error", () => {
@@ -76,14 +75,11 @@ describe("Header component", () => {
 
   describe("User info", () => {
 
-
     it("should render the user avatar correctly", () => {
       const wrapper = findByTestAttr(component, "user-avatar");
 
       expect(wrapper.length).toBe(1);
     })
-
-
 
     it("User menu close event", () => {
       const userBtn = findByTestAttr(component, "user-menu");
@@ -96,10 +92,6 @@ describe("Header component", () => {
       wrapper.props().onClose()
       expect(component.state().anchorEl2).toBe(null)
     })
-
-
-
-
 
     it("mark read link click event", () => {
       const wrapper = findByTestAttr(component, "mark-read-link")

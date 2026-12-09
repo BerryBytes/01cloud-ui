@@ -168,10 +168,6 @@ describe("Cluster Component", () => {
     expect(pvc_switch.length).toBe(1);
   });
 
-
-
-
-
   describe("GCP as provider", () => {
     beforeEach(() => {
       component.setProps({
